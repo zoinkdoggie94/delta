@@ -28,6 +28,13 @@
       },
       "versions": [
         {
+          "version": "2.748.1526",
+          "date": "2026-12-08T02:11:45Z",
+          "localizedDescription": "Updated to Delta 2.748.1526. Source maintained by Shrubbery / ShrubHub.",
+          "downloadURL": "https://cdn.glopdelivery.com/file/Delta-2.748.1526.ipa",
+          "size": 155302780
+        },
+        {
           "version": "2.747.1486",
           "date": "2026-11-17T08:00:19Z",
           "localizedDescription": "Updated to Delta 2.747.1486. Source maintained by Shrubbery / ShrubHub.",
